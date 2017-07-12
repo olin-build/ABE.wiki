@@ -1,5 +1,3 @@
-# Labels API
-
 ## Endpoints
 
 ### abe.olin.build/labels/

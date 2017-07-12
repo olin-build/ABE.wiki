@@ -1,5 +1,3 @@
-# Events API
-
 ## Endpoints
 
 ### abe.olin.build/events/
