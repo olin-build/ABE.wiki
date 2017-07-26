@@ -20,4 +20,4 @@
 | HTTP Method | Action |
 | ----------- | ------ |
 | GET | retrieve "dummy" event information with parent event id 24 and start datetime1 |
-| DELETE | delete event id 24 or change delete to be True for sub event|
+| DELETE | delete event id 24 or change delete to be True for sub event with rec_id datetime1|
