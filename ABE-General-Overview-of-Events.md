@@ -1,4 +1,5 @@
-For information on endpoints visit the [[Events API]].
+For information on endpoints visit [[Events API]].
+
 # Requesting Events
 The frontend makes a GET request to ABE's EventAPI. If no event_id or rec_id is given, ABE returns all events in the date range specified by the frontend. If an event_id or rec_id is given, the frontend is requesting information about a single event. Depending on what is given, a regular event, "dummy" recurring event, or sub_event is returned.
 [[assets/event_get.png]] 
