@@ -14,6 +14,10 @@ To edit an event, a PUT request is made. If the event_id points to a sub_event, 
 [[assets/event_put.png]]
 
 
+# Deleting Events
+To delete an event, a DELETE request is made. If the event_id points to a sub_event, then the "deleted" field in the sub_event is turned to True. This ensures that ABE will skip over the sub_event when answering GET requests. If the event_id points to a regular event, then the event is simply deleted from ABE's database. If the request is for a "dummy" object to be deleted, a sub_event is created with the "deleted" field equal to True.
+[[assets/event_delete.png]]
+
 # Recurring Events
 ABE define events that repeat with the RecurringEventDefinition document. The first event in the series has this document embedded in it. MongoDB stores this first event with the definition. When sending information to the frontend, ABE expands this first event with the definition into every occurrence of the recurrence. These "dummy" events are not saved in mongoDB, simply generated based on the definition stored in the database and created everytime the frontend requests events.
 [[assets/recurrence_frontend.png]]
