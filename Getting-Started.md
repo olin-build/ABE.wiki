@@ -30,7 +30,7 @@ To start your local MongoDB instance, run `sudo service mongod start`. You'll ne
 
 ### pyenv is having trouble building python versions
 
-Make sure you have the [relevant dependencies](https://github.com/pyenv/pyenv/wiki/Common-build-problems) installed. For Ubuntu/Debian this is
+Make sure you have the [relevant dependencies](https://github.com/pyenv/pyenv/wiki/Common-build-problems) installed. For Ubuntu/Debian these are
 ```shell
 sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
 libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev \
