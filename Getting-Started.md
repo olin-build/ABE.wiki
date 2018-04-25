@@ -1,3 +1,5 @@
+_The goal of this page is to provide a more in-depth introduction to getting started developing for ABE than the README._
+
 ## Tools
 
 [pipenv](https://github.com/pypa/pipenv) is used for package management.
