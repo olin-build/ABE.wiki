@@ -5,7 +5,7 @@ _The goal of this page is to provide a more in-depth introduction to getting sta
 [pipenv](https://github.com/pypa/pipenv) is used for package management.
 You can install it with pip: 
 ```shell
-pip install pyenv
+pip install pipenv
 ```
 
 [pyenv](https://github.com/pyenv/pyenv) is recommended for python version management.
