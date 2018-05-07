@@ -1,0 +1,1 @@
+[Auth Design](https://docs.google.com/document/d/1Bs0LHKTV_htTODrtyKclbVqfpD5vv4NAZQp1qukpWPI/edit#)
