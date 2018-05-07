@@ -1,9 +1,0 @@
-# Accessing ABE through its API
-
-ABE implements a RESTful API to create, read, update, and delete event and label data.
-
-## API Endpoints
-
-- [[/events/|Events API]]
-- [[/labels/|Labels API]]
-- [[/ics/|ICS API]]
