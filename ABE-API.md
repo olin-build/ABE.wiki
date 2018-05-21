@@ -1,6 +1,6 @@
 ## Testing the APIs
 
-The ABE API documentation is [[here|https://abe.olin.build/docs]]. This documentation describes ABE's [REST](https://en.wikipedia.org/wiki/Representational_state_transfer#Relationship_between_URL_and_HTTP_methods) (HTTP) endpoints. Click on a resource row ("events", "labels", etc.) to see its methods; click on a method to see it's description. Click on “Models” to see documentation for each of the models.
+The ABE API documentation is [[here|https://abe.olin.build/docs]]. This documentation describes ABE's [REST](https://en.wikipedia.org/wiki/Representational_state_transfer#Relationship_between_URL_and_HTTP_methods) (HTTP) endpoints. Click on a resource row ("events", "labels", etc.) to see its methods; click on a method to see its description. Click on “Models” to see documentation for each of the models.
 
 The documentation page contains interactive created via [Swagger](https://swagger.io/). You can “Try it out” to perform an operation from within the web page.
 
